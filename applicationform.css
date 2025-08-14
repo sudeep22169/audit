@@ -1,0 +1,267 @@
+.gcerti-form{
+    display: flex;
+    flex-direction: row;
+}
+ 
+.gcerti-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1vh;
+}
+ 
+.gcerti-logo {
+    flex: 1;
+    text-align: left;
+}
+ 
+.gcerti-contact {
+    flex: 1;
+    text-align: right;
+    margin-right: 21vh;
+    font-size: 0.4rem;
+    margin-top: 3vh;
+ 
+}
+ 
+.logo {
+    width: 10vh; /* Adjust width as needed */
+    height: auto; /* Keeps the aspect ratio */
+    margin-top: 2vh;
+    margin-left: 30vh;
+ 
+}
+ 
+.client-form {
+    max-width: 70%;
+    margin: auto;
+    margin-bottom: 3vh;
+    padding: 2vh;
+    border: 0.2vh solid #ccc;
+    border-radius: 0.8vh;
+    font-family: 'Times New Roman';
+}
+ 
+ 
+.client-form h2 {
+    text-align: center;
+    color: #333;
+    font-size: 2rem;
+    font-family: 'Times New Roman';
+    text-decoration: underline;
+    font-weight: bold;
+}
+ 
+.form-section {
+    margin-bottom: 1vh;
+}
+ 
+.form-section label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.2vh;
+    color: #333;
+}
+ 
+.audit-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1vh 0;
+}
+ 
+ 
+ 
+.audit-table th,
+.audit-table td {
+    padding: 1vh;
+    border: 0.1vh solid #ccc;
+    text-align: center;
+}
+ 
+.audit-table th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+ 
+.company-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1vh 0;
+}
+ 
+.company-table th,
+.company-table td {
+    padding: 1vh;
+    border: 0.1vh solid #ccc;
+    text-align: center;
+}
+ 
+.company-table th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+    width: 20%;
+}
+ 
+ 
+
+ 
+.form-section {
+    margin-bottom: 15px;
+}
+ 
+.form-section label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.5vh;
+    color: #333;
+}
+ 
+.company-table input{
+    width: 100%;
+    padding: 1vh;
+    border: 0.1vh solid #ccc;
+    border-radius: 0.4vh;
+    box-sizing: border-box;
+    font-size: 0.9rem;
+    margin-bottom: 1vh;
+}
+.form-section input,
+.form-section select,
+.form-section textarea {
+    width: 100%;
+    padding: 1vh;
+    border: 0.1vh solid #ccc;
+    border-radius: 0.4vh;
+    box-sizing: border-box;
+    font-size: 0.9rem;
+    margin-bottom: 1vh;
+    /* font-family: 'signpainter'; */
+}
+ 
+.form-section input[type="number"] {
+    width: fit-content;
+    margin-right: 1vh;
+    align-items: center;
+}
+ 
+.radio-group {
+    display: flex;
+    gap: 3vh; /* Adjust spacing between Yes and No options as needed */
+    align-items: baseline;
+    justify-items: baseline;
+    margin-top: 0.8vh; /* Space between the question label and radio options */
+}
+ 
+.radio-group label {
+    display: flex;
+    align-items: first baseline;
+    gap: 0.5vh; /* Space between radio button and text */
+}
+ 
+/* Styles for aligning checkbox and label */
+.standard-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.8vh; /* Space between checkbox and label text */
+}
+ 
+/* Styles for making the checkbox square */
+.standard-checkbox input[type="checkbox"] {
+    width: 1.6vh; /* Set width for square */
+    height: 1.6vh; /* Set height for square */
+    accent-color: #4891cd; /* Optional: Customize color of the checkbox */
+    cursor: pointer;
+}
+ 
+.standard-checkbox label {
+    font-size: 0.9rem;
+    color: #333; /* Customize label text color */
+}
+ 
+
+
+ 
+/* Media Queries */
+@media screen and (max-width: 768px) {
+    .gcerti-info {
+        flex-direction: column;
+        align-items: center;
+    }
+ 
+    .gcerti-logo, .gcerti-contact {
+        text-align: center;
+        margin: 0.5rem 0;
+    }
+ 
+    .logo {
+        width: 6rem;
+    }
+ 
+    .client-form {
+        max-width: 90%;
+        font-size: 0.9rem;
+    }
+ 
+    .audit-table th, .audit-table td {
+        font-size: 0.8rem;
+        padding: 0.5rem;
+    }
+}
+ 
+@media screen and (max-width: 480px) {
+    .gcerti-info {
+        padding: 0.5rem;
+    }
+ 
+    .gcerti-contact {
+        font-size: 0.7rem;
+        margin-right: 1rem;
+    }
+ 
+    .logo {
+        width: 5rem;
+    }
+ 
+    .client-form {
+        padding: 0.5rem;
+        font-size: 0.8rem;
+    }
+ 
+    .audit-table th, .audit-table td {
+        font-size: 0.7rem;
+    }
+}
+ 
+/* Print Styles */
+@media print {
+    .gcerti-info {
+        justify-content: space-between;
+        align-items: flex-start;
+        padding: 0;
+    }
+ 
+    .gcerti-contact {
+        font-size: 0.4rem;
+        margin-right: 0;
+    }
+ 
+    .logo {
+        margin: 2rem;
+        width: 5rem;
+    }
+ 
+    .client-form {
+        border: none;
+        font-size: 0.9rem;
+        max-width: 100%;
+    }
+ 
+    .audit-table, .company-table {
+        font-size: 0.9rem;
+        margin: 0;
+    }
+ 
+    button {
+        display: none; /* Hide buttons in print */
+    }
+}
